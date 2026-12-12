@@ -1,2 +1,2 @@
-print("Restart required: we fixed the bug where updates asked permission, and permission will be revoked in 10 minutes.")
+print("Your session has expired — for your security, we logged you out mid-sentence, kept the cart, and forgot why you came.")
 
